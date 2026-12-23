@@ -1,149 +1,69 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PeterPonyu/PeterPonyu/main/assets/head-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PeterPonyu/PeterPonyu/main/assets/head-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PeterPonyu/PeterPonyu/main/assets/head-wide-dark.svg">
+  <img src="https://raw.githubusercontent.com/PeterPonyu/PeterPonyu/main/assets/head-wide-light.svg" width="100%" alt="Zeyu Fu, PhD. AI for Science: methods and benchmarks for single-cell data. Science for AI: harnesses, telemetry and evaluation for AI agents. One mark for each public record: 214 studies, 320 simulated runs, 26 metrics, 67 methods, 17 packages.">
+</picture>
 
-# Zeyu Fu
+**[Homepage](https://peterponyu.github.io/)** · [ORCID](https://orcid.org/0009-0001-8329-0108) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59315299200) · [Web of Science](https://www.webofscience.com/wos/author/record/NOE-8588-2025) · [E-mail](mailto:fuzeyu99@126.com)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=70A5FD&center=true&vCenter=true&width=560&lines=AI+for+Science;Science+for+AI;AI+Scientist;Methods+%26+Research+Systems)](https://github.com/PeterPonyu)
-
-[![Homepage](https://img.shields.io/badge/Homepage-peterponyu.github.io-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://peterponyu.github.io/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--8329--0108-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-8329-0108)
-
-**Homepage:** [peterponyu.github.io](https://peterponyu.github.io/) · **GitHub:** [PeterPonyu](https://github.com/PeterPonyu)
-
-**Focus:** AI for Science · Science for AI
-
-</div>
-
-## About Me
+## About me
 
 I work on two axes: **AI for Science** and **Science for AI**.
 
 AI for Science means methods, benchmarks, and open software that accelerate research. Science for AI means harnesses, orchestration, telemetry, and evaluation that make AI usable for serious work.
 
-The publications below are application proof — evidence I can design, validate, write, and ship. Domain case work (including earlier single-cell studies) is not the identity.
+The publications below are application proof: evidence I can design, validate, write, and ship. Domain case work (including earlier single-cell studies) is not the identity.
 
-```text
-Background        : Direct Ph.D. track → Present
-Identity          : AI for Science · Science for AI
-Proof channel     : Peer-reviewed papers, packages, public tools
-Systems work      : Agent harnesses · orchestration · telemetry · QA
-Stack             : TypeScript/Node · Python · Shell · plugins/skills · GitHub Actions
-Open to           : AI scientist systems, research tooling, industry collaboration
-```
+<table>
+<tr><td><b>Background</b></td><td>PhD, 2025</td></tr>
+<tr><td><b>Proof channel</b></td><td>Peer-reviewed papers, packages, public tools</td></tr>
+<tr><td><b>Systems work</b></td><td>Agent harnesses, orchestration, telemetry, QA</td></tr>
+<tr><td><b>Stack</b></td><td>TypeScript/Node, Python, Shell, plugins and skills, GitHub Actions</td></tr>
+<tr><td><b>Open to</b></td><td>AI scientist systems, research tooling, industry collaboration</td></tr>
+</table>
 
-## Academic Profiles
+## Sites
 
-<div align="center">
+The same public data sets, metrics and methods run through all of these pages.
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--8329--0108-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-8329-0108)
-[![Homepage](https://img.shields.io/badge/Homepage-peterponyu.github.io-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://peterponyu.github.io/)
-[![Web of Science](https://img.shields.io/badge/Web_of_Science-NOE--8588--2025-5C2D91?style=for-the-badge&logo=clarivate&logoColor=white)](https://www.webofscience.com/wos/author/record/NOE-8588-2025)
-[![Scopus](https://img.shields.io/badge/Scopus-59315299200-E9711C?style=for-the-badge&logo=elsevier&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=59315299200)
-[![Email](https://img.shields.io/badge/Email-fuzeyu99%40126.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fuzeyu99@126.com)
+<table>
+<tr><td width="62"><img src="https://peterponyu.github.io/assets/badges/scportal.svg" width="36" height="36" alt=""></td><td><a href="https://peterponyu.github.io/scportal/"><b>SCPortal</b></a><br>Browse the data sets, metrics and methods of all the benchmarks in one place.</td></tr>
+<tr><td width="62"><img src="https://peterponyu.github.io/assets/badges/iAODE.svg" width="36" height="36" alt=""></td><td><a href="https://peterponyu.github.io/iAODE/"><b>iAODE</b></a><br>Move a slider through the simulated trajectories and watch six metrics respond.</td></tr>
+<tr><td width="62"><img src="https://peterponyu.github.io/assets/badges/liora-ui.svg" width="36" height="36" alt=""></td><td><a href="https://peterponyu.github.io/liora-ui/"><b>LAIOR Benchmarks</b></a><br>Compare the methods of the LAIOR benchmark, metric by metric.</td></tr>
+<tr><td width="62"><img src="https://peterponyu.github.io/assets/badges/MCCVAE.svg" width="36" height="36" alt=""></td><td><a href="https://peterponyu.github.io/MCCVAE/"><b>MCCVAE portal</b></a><br>The RNA and ATAC data sets, metrics and baseline methods of the MCCVAE benchmark.</td></tr>
+<tr><td width="62"><img src="https://peterponyu.github.io/assets/badges/scccvgben-next.svg" width="36" height="36" alt=""></td><td><a href="https://peterponyu.github.io/scccvgben-next/"><b>scCCVGBen cards</b></a><br>A page for each record of the scCCVGBen benchmark, 100 RNA and 100 ATAC.</td></tr>
+<tr><td width="62"><img src="https://peterponyu.github.io/assets/badges/scCCVGBen.svg" width="36" height="36" alt=""></td><td><a href="https://peterponyu.github.io/scCCVGBen/"><b>scCCVGBen atlas</b></a><br>The same benchmark as a reference, with its encoders, cell graphs and metrics explained.</td></tr>
+<tr><td width="62"><img src="https://peterponyu.github.io/assets/badges/GAHIB.svg" width="36" height="36" alt=""></td><td><a href="https://peterponyu.github.io/gahib-site/"><b>GAHIB</b></a><br>How the GAHIB method works, with its data sets, metrics and code.</td></tr>
+<tr><td width="62"><img src="https://peterponyu.github.io/assets/badges/ZF.svg" width="36" height="36" alt=""></td><td><a href="https://peterponyu.github.io/resources/"><b>Index of all records</b></a><br>Finds each data set, metric and method on every one of these sites.</td></tr>
+</table>
 
-</div>
+## Papers and packages
 
+<sup>#</sup> equal contribution, <sup>*</sup> corresponding author
 
-## Academic Proofs: Selected Publications
+<table>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/MCCVAE.svg" width="36" height="36" alt=""></td><td><b>MCCVAE</b>, 2026. Islands and bridges: Momentum contrastive coupling unifies discrete and continuous structure in single-cell omics.<br><b>Fu, Z.</b><sup>#,*</sup>, Chen, C.<sup>#</sup>, Zhang, K. <i>Biomedical Signal Processing and Control</i> 122, 110376, doi:<a href="https://doi.org/10.1016/j.bspc.2026.110376">10.1016/j.bspc.2026.110376</a><br><a href="https://www.sciencedirect.com/science/article/pii/S1746809426009304">ScienceDirect</a> · <a href="https://github.com/PeterPonyu/MCCVAE">Code</a> · <a href="https://pypi.org/project/mccvae/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/CCVGAE.svg" width="36" height="36" alt=""></td><td><b>CCVGAE</b>, 2026. CCVGAE: A centroid-coupled variational graph attention autoencoder for stable and interpretable single-cell representation learning.<br><b>Fu, Z.</b><sup>#,*</sup>, Liu, Y.<sup>#</sup>, Wang, J., Wang, S. <i>Array</i> 30, 100808, doi:<a href="https://doi.org/10.1016/j.array.2026.100808">10.1016/j.array.2026.100808</a><br><a href="https://www.sciencedirect.com/science/article/pii/S2590005626001311">ScienceDirect</a> · <a href="https://github.com/PeterPonyu/CCVGAE">Code</a> · <a href="https://pypi.org/project/ccvgae/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/CLOP-DiT.svg" width="36" height="36" alt=""></td><td><b>CLOP-DiT</b>, 2026. CLOP-DiT: Structured-metadata-conditioned single-cell latent generation via contrastive language-omics pretraining and Diffusion Transformers.<br><b>Fu, Z.</b><sup>#,*</sup>, Liu, Y.<sup>#</sup>, Wang, J.<sup>*</sup>, Wang, S.<sup>*</sup> <i>Array</i> 30, 100934, doi:<a href="https://doi.org/10.1016/j.array.2026.100934">10.1016/j.array.2026.100934</a><br><a href="https://www.sciencedirect.com/science/article/pii/S2590005626002572">ScienceDirect</a> · <a href="https://github.com/PeterPonyu/CLOP-DiT">Code</a> · <a href="https://pypi.org/project/clop-dit/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/GAHIB.svg" width="36" height="36" alt=""></td><td><b>GAHIB</b>, 2026. GAHIB: Graph Attention VAE with a Hyperbolic Information Bottleneck for Biologically Structured Single-Cell Representations.<br><b>Fu, Z.</b><sup>#,*</sup>, Fu, J.<sup>#</sup>, Wang, X.<sup>#</sup>, Liu, Y.<sup>*</sup>, Ran, T.<sup>*</sup> <i>Frontiers in Genetics</i> 17, 1863100, doi:<a href="https://doi.org/10.3389/fgene.2026.1863100">10.3389/fgene.2026.1863100</a><br><a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1863100/full">Frontiers</a> · <a href="https://github.com/PeterPonyu/GAHIB">Code</a> · <a href="https://pypi.org/project/gahib/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/scCCVGBen.svg" width="36" height="36" alt=""></td><td><b>scCCVGBen</b>, 2026. scCCVGBen for Benchmarking of Single-Cell Representation Learning Anchored on a Centroid-Coupled Variational Graph Attention Autoencoder across scRNA-seq and scATAC-seq.<br><b>Fu, Z.</b><sup>#</sup>, Fu, J.<sup>#</sup>, Chen, C.<sup>#</sup>, Zhang, K., Wang, J.<sup>*</sup>, Ran, T.<sup>*</sup>, Wang, S.<sup>*</sup> <i>Frontiers in Genetics</i> 17, 1822168, doi:<a href="https://doi.org/10.3389/fgene.2026.1822168">10.3389/fgene.2026.1822168</a><br><a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1822168/full">Frontiers</a> · <a href="https://github.com/PeterPonyu/scCCVGBen">Code</a> · <a href="https://pypi.org/project/scccvgben/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/Liora.svg" width="36" height="36" alt=""></td><td><b>LAIOR</b>, 2026. LAIOR: A Hyperbolic Neural ODE Variational Framework for Interpretable Single-Cell Manifold Learning and Trajectory Inference.<br><b>Fu, Z.</b><sup>#,*</sup>, Fu, J.<sup>#</sup>, Zhang, K., Ran, T.<sup>*</sup>, Chen, C.<sup>*</sup> <i>Frontiers in Genetics</i> 17, 1838613, doi:<a href="https://doi.org/10.3389/fgene.2026.1838613">10.3389/fgene.2026.1838613</a><br><a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1838613/full">Frontiers</a> · <a href="https://github.com/PeterPonyu/Liora">Code</a> · <a href="https://pypi.org/project/laior/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/iAODE.svg" width="36" height="36" alt=""></td><td><b>iAODE</b>, 2026. iAODE for Benchmarking and Continuum Modeling of Single-Cell Chromatin Accessibility.<br><b>Fu, Z.</b><sup>#,*</sup>, Chen, C.<sup>#</sup>, Wang, S. et al. <i>Communications Biology</i>, doi:<a href="https://doi.org/10.1038/s42003-026-09768-8">10.1038/s42003-026-09768-8</a><br><a href="https://pubmed.ncbi.nlm.nih.gov/41775921/">PubMed</a> · <a href="https://github.com/PeterPonyu/iAODE">Code</a> · <a href="https://pypi.org/project/iaode/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/LiVAE.svg" width="36" height="36" alt=""></td><td><b>LiVAE</b>, 2026. Lorentz-Regularized Interpretable VAE for Multi-Scale Single-Cell Transcriptomic and Epigenomic Embeddings.<br><b>Fu, Z.</b><sup>#,*</sup>, Fu, J.<sup>#</sup>, Chen, C.<sup>#</sup> et al. <i>Frontiers in Genetics</i> 16, 1713727, doi:<a href="https://doi.org/10.3389/fgene.2025.1713727">10.3389/fgene.2025.1713727</a><br><a href="https://pubmed.ncbi.nlm.nih.gov/41555918/">PubMed</a> · <a href="https://github.com/PeterPonyu/LiVAE">Code</a> · <a href="https://pypi.org/project/livae-sc/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/iVAE.svg" width="36" height="36" alt=""></td><td><b>iVAE</b>, 2025. iVAE: An Interpretable Representation Learning Framework Enhancing Clustering Performance for Single-Cell Data.<br><b>Fu, Z.</b><sup>#,*</sup>, Chen, C.<sup>#</sup>, Wang, S. et al. <i>BMC Biology</i> 23, 213, doi:<a href="https://doi.org/10.1186/s12915-025-02315-7">10.1186/s12915-025-02315-7</a><br><a href="https://pubmed.ncbi.nlm.nih.gov/40660220/">PubMed</a> · <a href="https://github.com/PeterPonyu/iVAE">Code</a> · <a href="https://pypi.org/project/ivae-sc/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/CODE.svg" width="36" height="36" alt=""></td><td><b>CODE</b>, 2025. Correlated Latent Space Learning for Structural Differentiation Modeling in Single Cell RNA Data.<br><b>Fu, Z.</b><sup>#,*</sup>, Chen, C.<sup>#</sup> <i>Computers in Biology and Medicine</i> 198(A), 111115, doi:<a href="https://doi.org/10.1016/j.compbiomed.2025.111115">10.1016/j.compbiomed.2025.111115</a><br><a href="https://pubmed.ncbi.nlm.nih.gov/41046682/">PubMed</a> · <a href="https://github.com/PeterPonyu/CODE">Code</a> · <a href="https://pypi.org/project/scCODE/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/GNODEVAE.svg" width="36" height="36" alt=""></td><td><b>GNODEVAE</b>, 2025. GNODEVAE: A Graph-Based ODE-VAE Enhances Clustering for Single-Cell Data.<br><b>Fu, Z.</b><sup>#,*</sup>, Chen, C.<sup>#</sup>, Wang, S. et al. <i>BMC Genomics</i> 26, 767, doi:<a href="https://doi.org/10.1186/s12864-025-11946-7">10.1186/s12864-025-11946-7</a><br><a href="https://pubmed.ncbi.nlm.nih.gov/40841610/">PubMed</a> · <a href="https://github.com/PeterPonyu/GNODEVAE">Code</a> · <a href="https://pypi.org/project/gnodevae/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/scfocus.svg" width="36" height="36" alt=""></td><td><b>scFocus</b>, 2025. scFocus: Detecting Branching Probabilities in Single-cell Data with SAC.<br>Chen, C.<sup>#</sup>, <b>Fu, Z.</b><sup>#,*</sup>, Yang, J. et al. <i>Computational and Structural Biotechnology Journal</i> 27, 2243–2263, doi:<a href="https://doi.org/10.1016/j.csbj.2025.04.036">10.1016/j.csbj.2025.04.036</a><br><a href="https://pubmed.ncbi.nlm.nih.gov/40520594/">PubMed</a> · <a href="https://github.com/PeterPonyu/scfocus">Code</a> · <a href="https://pypi.org/project/scfocus-sc/">PyPI</a></td></tr>
+<tr><td width="62" valign="top"><img src="https://peterponyu.github.io/assets/badges/scRL.svg" width="36" height="36" alt=""></td><td><b>scRL</b>, 2025. scRL: Utilizing Reinforcement Learning to Evaluate Fate Decisions in Single-Cell Data.<br><b>Fu, Z.</b><sup>#</sup>, Chen, C.<sup>#</sup>, Wang, S. et al. <i>Biology</i> 14(6), 679, doi:<a href="https://doi.org/10.3390/biology14060679">10.3390/biology14060679</a><br><a href="https://pubmed.ncbi.nlm.nih.gov/40563931/">PubMed</a> · <a href="https://github.com/PeterPonyu/scRL">Code</a> · <a href="https://pypi.org/project/scrl-fatedecision/">PyPI</a></td></tr>
+</table>
 
-> <sup>#</sup> Equal contribution &ensp; <sup>\*</sup> Corresponding author
+## On GitHub
 
-**Fu, Z.**<sup>#,\*</sup>, Chen, C.<sup>#</sup>, Zhang, K. (2026).
-Islands and bridges: Momentum contrastive coupling unifies discrete and continuous structure in single-cell omics.
-***Biomedical Signal Processing and Control***, 122, 110376.
-[![DOI](https://img.shields.io/badge/DOI-10.1016/j.bspc.2026.110376-blue?style=flat-square)](https://doi.org/10.1016/j.bspc.2026.110376) [![ScienceDirect](https://img.shields.io/badge/ScienceDirect-S1746809426009304-orange?style=flat-square)](https://www.sciencedirect.com/science/article/pii/S1746809426009304) [![GitHub](https://img.shields.io/badge/Code-MCCVAE-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/MCCVAE)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PeterPonyu&theme=github_dark"><img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PeterPonyu&theme=github" alt="GitHub statistics"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PeterPonyu&theme=github_dark"><img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PeterPonyu&theme=github" alt="Languages by commits"></picture>
 
-**Fu, Z.**<sup>#,\*</sup>, Liu, Y.<sup>#</sup>, Wang, J., Wang, S. (2026).
-CCVGAE: A centroid-coupled variational graph attention autoencoder for stable and interpretable single-cell representation learning.
-***Array***, 30, 100808.
-[![DOI](https://img.shields.io/badge/DOI-10.1016/j.array.2026.100808-blue?style=flat-square)](https://doi.org/10.1016/j.array.2026.100808) [![ScienceDirect](https://img.shields.io/badge/ScienceDirect-S2590005626001311-orange?style=flat-square)](https://www.sciencedirect.com/science/article/pii/S2590005626001311) [![GitHub](https://img.shields.io/badge/Code-CCVGAE-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/CCVGAE)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PeterPonyu&theme=github_dark"><img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PeterPonyu&theme=github" alt="Contributions over time"></picture>
 
-**Fu, Z.**<sup>#,\*</sup>, Liu, Y.<sup>#</sup>, Wang, J., Wang, S. (2026).
-CLOP-DiT: Structured-metadata-conditioned single-cell latent generation via contrastive language-omics pretraining and Diffusion Transformers.
-***Array***, 30, 100934.
-[![DOI](https://img.shields.io/badge/DOI-10.1016/j.array.2026.100934-blue?style=flat-square)](https://doi.org/10.1016/j.array.2026.100934) [![ScienceDirect](https://img.shields.io/badge/ScienceDirect-S2590005626002572-orange?style=flat-square)](https://www.sciencedirect.com/science/article/pii/S2590005626002572) [![GitHub](https://img.shields.io/badge/Code-CLOP--DiT-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/CLOP-DiT)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=PeterPonyu&theme=github-dark&hide_border=true&cache_seconds=1800"><img src="https://streak-stats.demolab.com/?user=PeterPonyu&theme=default&hide_border=true&cache_seconds=1800" height="150" alt="GitHub streak"></picture> <a href="https://tokscale.ai/u/PeterPonyu"><img src="https://tokscale.ai/api/embed/PeterPonyu/svg?sort=cost&compact=1" height="150" alt="Token statistics"></a>
 
-**Fu, Z.**<sup>#,\*</sup>, Fu, J.<sup>#</sup>, Wang, X.<sup>#</sup>, Liu, Y.<sup>\*</sup>, Ran, T.<sup>\*</sup> (2026).
-GAHIB: Graph Attention VAE with a Hyperbolic Information Bottleneck for Biologically Structured Single-Cell Representations.
-***Frontiers in Genetics***, 17, 1863100.
-[![DOI](https://img.shields.io/badge/DOI-10.3389/fgene.2026.1863100-blue?style=flat-square)](https://doi.org/10.3389/fgene.2026.1863100) [![Frontiers](https://img.shields.io/badge/Frontiers-full--text-green?style=flat-square)](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1863100/full) [![GitHub](https://img.shields.io/badge/Code-GAHIB-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/GAHIB)
-
-**Fu, Z.**<sup>#</sup>, Fu, J.<sup>#</sup>, Chen, C.<sup>#</sup>, Zhang, K., Wang, J.<sup>\*</sup>, Ran, T.<sup>\*</sup>, Wang, S.<sup>\*</sup> (2026).
-scCCVGBen for Benchmarking of Single-Cell Representation Learning Anchored on a Centroid-Coupled Variational Graph Attention Autoencoder across scRNA-seq and scATAC-seq.
-***Frontiers in Genetics***, 17, 1822168.
-[![DOI](https://img.shields.io/badge/DOI-10.3389/fgene.2026.1822168-blue?style=flat-square)](https://doi.org/10.3389/fgene.2026.1822168) [![Frontiers](https://img.shields.io/badge/Frontiers-full--text-green?style=flat-square)](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1822168/full) [![GitHub](https://img.shields.io/badge/Code-scCCVGBen-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/scCCVGBen)
-
-**Fu, Z.**<sup>#,\*</sup>, Fu, J.<sup>#</sup>, Zhang, K., Ran, T.<sup>\*</sup>, Chen, C.<sup>\*</sup> (2026).
-LAIOR: A Hyperbolic Neural ODE Variational Framework for Interpretable Single-Cell Manifold Learning and Trajectory Inference.
-***Frontiers in Genetics***, 17, 1838613.
-[![DOI](https://img.shields.io/badge/DOI-10.3389/fgene.2026.1838613-blue?style=flat-square)](https://doi.org/10.3389/fgene.2026.1838613) [![Frontiers](https://img.shields.io/badge/Frontiers-full--text-green?style=flat-square)](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1838613/full) [![GitHub](https://img.shields.io/badge/Code-Liora-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/Liora)
-
-**Fu, Z.**<sup>#,\*</sup>, Chen, C.<sup>#</sup>, Wang, S. et al. (2025).
-iVAE: An Interpretable Representation Learning Framework Enhancing Clustering Performance for Single-Cell Data.
-***BMC Biology***, 23, 213.
-[![DOI](https://img.shields.io/badge/DOI-10.1186/s12915--025--02315--7-blue?style=flat-square)](https://doi.org/10.1186/s12915-025-02315-7) [![PubMed](https://img.shields.io/badge/PMID-40660220-green?style=flat-square)](https://pubmed.ncbi.nlm.nih.gov/40660220/) [![GitHub](https://img.shields.io/badge/Code-iVAE-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/iVAE)
-
-**Fu, Z.**<sup>#,\*</sup>, Chen, C.<sup>#</sup>, Wang, S. et al. (2026).
-iAODE for Benchmarking and Continuum Modeling of Single-Cell Chromatin Accessibility.
-***Communications Biology***.
-[![DOI](https://img.shields.io/badge/DOI-10.1038/s42003--026--09768--8-blue?style=flat-square)](https://doi.org/10.1038/s42003-026-09768-8) [![PubMed](https://img.shields.io/badge/PMID-41775921-green?style=flat-square)](https://pubmed.ncbi.nlm.nih.gov/41775921/) [![GitHub](https://img.shields.io/badge/Code-iAODE-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/iAODE)
-
-**Fu, Z.**<sup>#,\*</sup>, Chen, C.<sup>#</sup> (2025).
-Correlated Latent Space Learning for Structural Differentiation Modeling in Single Cell RNA Data.
-***Computers in Biology and Medicine***, 198(A), 111115.
-[![DOI](https://img.shields.io/badge/DOI-10.1016/j.compbiomed.2025.111115-blue?style=flat-square)](https://doi.org/10.1016/j.compbiomed.2025.111115) [![PubMed](https://img.shields.io/badge/PMID-41046682-green?style=flat-square)](https://pubmed.ncbi.nlm.nih.gov/41046682/) [![GitHub](https://img.shields.io/badge/Code-CODE-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/CODE)
-
-**Fu, Z.**<sup>#,\*</sup>, Chen, C.<sup>#</sup>, Wang, S. et al. (2025).
-GNODEVAE: A Graph-Based ODE-VAE Enhances Clustering for Single-Cell Data.
-***BMC Genomics***, 26, 767.
-[![DOI](https://img.shields.io/badge/DOI-10.1186/s12864--025--11946--7-blue?style=flat-square)](https://doi.org/10.1186/s12864-025-11946-7) [![PubMed](https://img.shields.io/badge/PMID-40841610-green?style=flat-square)](https://pubmed.ncbi.nlm.nih.gov/40841610/) [![GitHub](https://img.shields.io/badge/Code-GNODEVAE-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/GNODEVAE)
-
-Chen, C.<sup>#</sup>, **Fu, Z.**<sup>#,\*</sup>, Yang, J. et al. (2025).
-scFocus: Detecting Branching Probabilities in Single-cell Data with SAC.
-***Computational and Structural Biotechnology Journal***, 27, 2243--2263.
-[![DOI](https://img.shields.io/badge/DOI-10.1016/j.csbj.2025.04.036-blue?style=flat-square)](https://doi.org/10.1016/j.csbj.2025.04.036) [![PubMed](https://img.shields.io/badge/PMID-40520594-green?style=flat-square)](https://pubmed.ncbi.nlm.nih.gov/40520594/) [![GitHub](https://img.shields.io/badge/Code-scFocus-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/scfocus)
-
-**Fu, Z.**<sup>#,\*</sup>, Fu, J.<sup>#</sup>, Chen, C.<sup>#</sup> et al. (2026).
-Lorentz-Regularized Interpretable VAE for Multi-Scale Single-Cell Transcriptomic and Epigenomic Embeddings.
-***Frontiers in Genetics***, 16, 1713727.
-[![DOI](https://img.shields.io/badge/DOI-10.3389/fgene.2025.1713727-blue?style=flat-square)](https://doi.org/10.3389/fgene.2025.1713727) [![PubMed](https://img.shields.io/badge/PMID-41555918-green?style=flat-square)](https://pubmed.ncbi.nlm.nih.gov/41555918/) [![GitHub](https://img.shields.io/badge/Code-LiVAE-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/LiVAE)
-
-**Fu, Z.**<sup>#</sup>, Chen, C.<sup>#</sup>, Wang, S. et al. (2025).
-scRL: Utilizing Reinforcement Learning to Evaluate Fate Decisions in Single-Cell Data.
-***Biology***, 14(6), 679.
-[![DOI](https://img.shields.io/badge/DOI-10.3390/biology14060679-blue?style=flat-square)](https://doi.org/10.3390/biology14060679) [![PubMed](https://img.shields.io/badge/PMID-40563931-green?style=flat-square)](https://pubmed.ncbi.nlm.nih.gov/40563931/) [![GitHub](https://img.shields.io/badge/Code-scRL-181717?style=flat-square&logo=github)](https://github.com/PeterPonyu/scRL)
-
-
-## GitHub Stats & AI Usage
-
-<div align="center">
-
-<a href="https://github.com/PeterPonyu">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PeterPonyu&theme=tokyonight" alt="GitHub Stats" />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PeterPonyu&theme=tokyonight" alt="Top Languages" />
-</a>
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=PeterPonyu&theme=tokyonight&hide_border=true&cache_seconds=1800)](https://github.com/PeterPonyu)
-
-[![Tokscale Stats](https://tokscale.ai/api/embed/PeterPonyu/svg?sort=cost&compact=1)](https://tokscale.ai/u/PeterPonyu)
-
-[![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PeterPonyu&theme=tokyonight)](https://github.com/PeterPonyu)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PeterPonyu/PeterPonyu/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PeterPonyu/PeterPonyu/output/github-contribution-grid-snake.svg" />
-  <img alt="github-contribution-grid-snake" src="https://raw.githubusercontent.com/PeterPonyu/PeterPonyu/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
-
-<div align="center">
-
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)](https://github.com/piyushsuthar/github-readme-quotes)
-
-</div>
-
-<div align="center">
-
-**Public identity:** [Homepage](https://peterponyu.github.io/) &middot; [ORCID](https://orcid.org/0009-0001-8329-0108) &middot; [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59315299200) &middot; [Web of Science](https://www.webofscience.com/wos/author/record/NOE-8588-2025)
-
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PeterPonyu/PeterPonyu/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/PeterPonyu/PeterPonyu/output/github-contribution-grid-snake.svg" alt="Contributions of the last year"></picture>
