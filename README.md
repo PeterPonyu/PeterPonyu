@@ -49,7 +49,6 @@ I work on **AI for Science** and **Science for AI**.
 <tr><td width="25%" valign="top"><b>MoCoO</b></td><td>Count-based VAE for single-cell embeddings with momentum contrast and neural ODE modules.<br><a href="https://github.com/PeterPonyu/MoCoO">Code</a> · <a href="https://pypi.org/project/mocoo/">PyPI</a> · <a href="https://peterponyu.github.io/MoCoO/">Site</a> · <a href="https://doi.org/10.64898/2026.03.27.714791">Preprint</a></td></tr>
 <tr><td width="25%" valign="top"><b>PanODE-DPMM</b></td><td>Autoencoders with a Dirichlet process mixture prior and flow-matching refinement.<br><a href="https://github.com/PeterPonyu/PanODE-DPMM">Code</a> · <a href="https://peterponyu.github.io/PanODE-DPMM/">Site</a> · <a href="https://doi.org/10.64898/2026.03.26.714611">Preprint</a></td></tr>
 <tr><td width="25%" valign="top"><b>PanODE-Topic</b></td><td>Neural topic models with flow-matching refinement for single-cell data.<br><a href="https://github.com/PeterPonyu/PanODE-Topic">Code</a> · <a href="https://peterponyu.github.io/PanODE-Topic/">Site</a> · <a href="https://doi.org/10.64898/2026.03.26.714651">Preprint</a></td></tr>
-<tr><td width="25%" valign="top"><b>scMetaIntel-Hub</b></td><td>Search for single-cell studies in GEO with local language models.<br><a href="https://github.com/PeterPonyu/scMetaIntel-Hub">Code</a> · <a href="https://peterponyu.github.io/scMetaIntel-Hub/">Site</a></td></tr>
 </table>
 
 ## Data and sites
